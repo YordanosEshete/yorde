@@ -9,7 +9,7 @@ export function App() {
             <header class="mb-12">
                 <div class="flex items-start gap-5">
                     <img
-                        src="/yord.webp"
+                        src="/yordportfolio.jpg"
                         alt="Yordanos Eshete"
                         class="w-20 h-20 rounded object-cover border border-gray-300 shrink-0"
                     />
